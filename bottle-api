@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "price": 20,
+    "weight": "25g",
+    "usageDuration": "1 month",
+    "canHold": {
+      "hot": false,
+      "cold": true
+    },
+    "image": "https://example.com/images/aquafina-500ml.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Mum",
+    "capacity": "1L",
+    "material": "Plastic",
+    "price": 30,
+    "weight": "40g",
+    "usageDuration": "2 months",
+    "canHold": {
+      "hot": false,
+      "cold": true
+    },
+    "image": "https://example.com/images/mum-1l.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Spa",
+    "capacity": "750ml",
+    "material": "Glass",
+    "price": 120,
+    "weight": "600g",
+    "usageDuration": "5 years",
+    "canHold": {
+      "hot": true,
+      "cold": true
+    },
+    "image": "https://example.com/images/spa-750ml.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Kinley",
+    "capacity": "2L",
+    "material": "Plastic",
+    "price": 50,
+    "weight": "80g",
+    "usageDuration": "3 months",
+    "canHold": {
+      "hot": false,
+      "cold": true
+    },
+    "image": "https://example.com/images/kinley-2l.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Klean Kanteen",
+    "capacity": "600ml",
+    "material": "Stainless Steel",
+    "price": 1500,
+    "weight": "320g",
+    "usageDuration": "10 years",
+    "canHold": {
+      "hot": true,
+      "cold": true
+    },
+    "image": "https://example.com/images/klean-kanteen-600ml.jpg"
+  }
+]
